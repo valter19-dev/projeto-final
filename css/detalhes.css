@@ -1,0 +1,143 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* Estilos gerais */
+html,
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0f172a;
+    /* fundo escuro */
+    color: #f1f5f9;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container-dashboard {
+    display: flex;
+    min-height: 100vh
+}
+
+/*Menu lateral*/
+.menu-lateral {
+    width: 220px;
+    height: fit-content;
+    background-color: #0f2937;
+    padding: 20px;
+}
+
+.titulo-dashboard {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.lista-menu {
+    list-style: none;
+    padding: 0;
+}
+
+.item-menu {
+    display: block;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    background-color: #3741514f;
+    color: white;
+    transition: background 0.3s;
+}
+
+.item-menu:hover,
+.item-menu.ativo {
+    background-color: #2563eb;
+}
+
+.conteudo-principal {
+    flex: 1;
+    padding: 30px;
+}
+
+.cabecalho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 60px;
+}
+
+.titulo-pagina {
+    font-size: 1.5em;
+}
+
+.botao-voltar {
+    padding: 10px 16px;
+    background-color: #3b82f6;
+    color: #fff;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.botao-editar {
+    padding: 10px 16px;
+    background-color: #22c55e;
+    color: #fff;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.botao-vermelho {
+    padding: 10px 16px;
+    background-color: #d50303;
+    color: #fff;
+    border-radius: 8px;
+    font-weight: bold;
+    margin-inline: 70px;
+}
+
+.btn {
+    margin-top: 25px;
+}
+
+.titulo-tarefas {
+    font-size: 1em;
+    margin: 10px;
+}
+
+/* ====== Responsividade ====== */
+@media (max-width: 768px) {
+    .container-dashboard {
+        flex-direction: column;
+        font-size: 14px;
+        grid-template-columns: 1fr;
+    }
+
+    .menu-lateral {
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        overflow-x: auto;
+    }
+
+    .lista-menu {
+        display: flex;
+        flex-direction: row;
+        gap: 10px;
+    }
+
+    .item-menu {
+        flex: 1;
+        text-align: center;
+    }
+}

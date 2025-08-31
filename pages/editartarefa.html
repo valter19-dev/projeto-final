@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Editar Tarefa</title>
+    <link rel="stylesheet" href="/css/estilo.css">
+</head>
+
+<body class="tela-dashboard">
+    <aside class="menu-lateral">
+        <h2>Dashboard</h2>
+        <ul>
+            <li><a href="/pages/dashboard.html">Minhas Tarefas</a></li>
+            <li><a href="/pages/criartarefa.html">Criar Tarefa</a></li>
+            <li><a href="#">Configurações</a></li>
+            <li><a href="/index.html">Sair</a></li>
+        </ul>
+    </aside>
+
+    <main>
+        <h1>Editar Tarefa</h1>
+        <form class="caixa-formulario">
+            <label>Título da Tarefa</label>
+            <input type="text" value="Revisar proposta do cliente">
+
+            <label>Descrição</label>
+            <textarea>Verificar escopo do projeto...</textarea>
+
+            <label>Status</label>
+            <select>
+                <option>Pendente</option>
+                <option>Concluída</option>
+            </select>
+
+            <button class="btn-verde">Salvar Alterações</button>
+            <a href="/pages/dashboard.html" class="btn-azul">Cancelar</a>
+            <button class="btn-vermelho">Excluir</button>
+        </form>
+    </main>
+</body>
+
+</html>
